@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #144d3c;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0d3328;
+}
+
+/* Selection */
+::selection {
+  background-color: #144d3c;
+  color: #fbe7c5;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Line clamp utility */
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+/* Z-index layers */
+.z-60 {
+  z-index: 60;
+}
+.z-70 {
+  z-index: 70;
+}
+
+/* Font rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Prevent horizontal scroll */
+body {
+  overflow-x: hidden;
+}
+
+/* Cormorant Italic */
+em {
+  font-style: italic;
+}
